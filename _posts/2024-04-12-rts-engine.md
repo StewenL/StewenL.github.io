@@ -2,8 +2,8 @@
 title: "Custom RTS Engine"
 categories: [Group Projects]
 image:
-  path: assets/post_data/rts-engine/cover.png
-description: A custom engine developed in a team of 7 during my second year at BUaS.
+  path: assets/post_data/rts-engine/combat_showcase.gif
+description: A custom engine developed in a team of 7 programmers during my second year at BUaS.
 skills: [Group, C++, Remote Development]
 show_on_home_page: true
 ---
@@ -20,9 +20,12 @@ Another experience that will stick with me was the importance of keeping our tas
 
 ## Technical Decisions
 
-Below, I will go over a handful of features I developed during the block. The what, the why, and my learnings.
+Below, I will go over: the what, the why, and my learnings.
 
-### Formation Behaviour
+### Formation Behavior
+
+![formation-selection](../assets/post_data/rts-engine/formation_selection_showcase.gif)
+*Demo of the formation changing size based on the player's selection.*
 
 **What does the formation class do?** The formation class handles the calculation and upkeep of the positions that units need to move to, to maintain a certain shape. Units can be added dynamically and the formation will recalculate according to the new amount of units.
 
@@ -95,16 +98,8 @@ void Formation::AssignSlots()
 
 Overall, I calculated the time complexity to be `Nlog(N)`. This was mainly affected by the sort that needed to be done. One consideration I had at the time was that a vector sorted once at the end after insertion might be better than the multimap. Though, I saw that it did not change the time complexity and kept it the same.
 
-Though, as of writing this, I was curious if this really was the better choice and took a deeper look into it. I can now see that while the time complexity would remain the same, the vector is far better suited for the task. It stores the elements back to back in memory and I do not benefit from multimaps strengths in an everchanging sorted collection. I think at the time, I just liked that the multimap just did the sorting for you..
+Though, as of writing this, I was curious if this really was the better choice and took a deeper look into it. I can now see that while the time complexity would remain the same, the vector is far better suited for the task. It stores the elements back to back in memory and I do not benefit from multimaps strengths in an ever-changing sorted collection. I think at the time, I just liked that the multimap just did the sorting for you..
 
-### Demo State Machine
-
-...
-
-### Combat System
-
-...
-
-## Showcase
+## Full Gameplay Showcase
 
 [Click here to watch the showcase on Youtube.](https://www.youtube.com/watch?v=N8P9ODv35rA)
