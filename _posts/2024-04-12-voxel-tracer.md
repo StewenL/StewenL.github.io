@@ -2,7 +2,7 @@
 title: "Voxel Ray Tracer"
 categories: [Solo Projects]
 image:
-  path: assets/post_data/ray-tracer/tracer_gameplay.gif
+  path: assets/post_data/voxel-tracer/tracer_gameplay.gif
 description: A voxel ray tracer, and a small stealth game made with it, developed during my first year at BUaS.
 skills: [Solo, C++, Rendering]
 show_on_home_page: true
