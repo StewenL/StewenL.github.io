@@ -5,6 +5,19 @@ icon: fa-solid fa-user
 order: 1
 ---
 
+<style>
+  @media (min-width: 1200px) {
+    #panel-wrapper {
+      display: none;
+    }
+
+    main,
+    #tail-wrapper {
+      width: 100% !important;
+    }
+  }
+</style>
+
 <h3>A list of the group projects that I've worked on</h3>
 
 {% include lang.html %}
