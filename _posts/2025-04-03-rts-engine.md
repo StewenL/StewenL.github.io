@@ -4,7 +4,7 @@ categories: [Group Projects]
 image:
   path: assets/post_data/rts-engine/combat_showcase.gif
 description: A custom engine developed in a team of 7 programmers during my second year at BUaS.
-skills: [Group, C++, Remote Development]
+skills: [Group, Custom Engine, C++]
 show_on_home_page: true
 ---
 
@@ -20,7 +20,7 @@ Another experience that will stick with me was the importance of keeping our tas
 
 ## Technical Decisions
 
-Below, I will go over: the what, the why, and my learnings. I'll start with an in-depth look at one feature, and end with a high-level view of the rest of the things I worked on.
+Below, I will go over: the what, the why, and my learnings. Starting with an in-depth look at one feature, and ending with a high-level view of the rest of the things I worked on.
 
 ### Formation Behavior
 

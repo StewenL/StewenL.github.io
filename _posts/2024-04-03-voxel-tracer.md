@@ -20,7 +20,7 @@ Another experience that will stick with me is that I learned the most from the t
 
 ## Technical Decisions
 
-Below, I will go over: the what, the why, and my learnings. I'll start with an in-depth look at one feature, and end with a high-level view of the rest of the things I worked on.
+Below, I will go over: the what, the why, and my learnings. Starting with an in-depth look at one feature, and ending with a high-level view of the rest of the things I worked on.
 
 ### Multi-Level Grid Traversal
 
@@ -105,7 +105,7 @@ Once everything was in place, I wanted to compare my single-level DDA to the mul
 
 But, there was still a limitation here. Once a ray finds a brick with voxels in it, it steps down to the voxel grid and stays there. So if it passes through a brick with voxels, but doesn't hit anything, it goes through the rest of the world one voxel at a time. Stepping back up to the bricks would be the complete version of this algorithm. Though, after consulting Jacco, it seemed the difference would be rather minimal. As I had already spent a week on it, I decided to leave it there and move on.
 
-### Other Learnings
+### More Features and Challenges Summarized
 
 - **Glass (dielectrics):** My glass voxels were completely black at first. After stepping through with the debugger, I was sure that my math was correct, so the issue had to be outside of the material code. It turned out that my main trace function multiplied every bounce by the albedo of what it hit, even when that was air, which made everything 0. Moving the albedo into the materials that need it fixed it. I also learned to store a bool in the ray to keep track of whether it is inside of a material.
 - **Anti-aliasing:** I was unsure of how to send out multiple rays per pixel, until I realized that I didn't have to. I was already averaging the color over multiple frames, so one ray with a small random offset per frame gives the same smooth result over time.

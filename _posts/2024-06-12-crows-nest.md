@@ -22,7 +22,7 @@ Another experience that will stick with me is learning what to do when I get stu
 
 ## Technical Decisions
 
-Below, I will go over: the what, the why, and my learnings. I'll start with an in-depth look at one feature, and end with a high-level view of the rest of the things I worked on.
+Below, I will go over: the what, the why, and my learnings. Starting with an in-depth look at one feature, and ending with a high-level view of the rest of the things I worked on.
 
 ### Fog as a Post-Process
 
@@ -52,7 +52,7 @@ My first version did exactly that, using the distance between the camera and the
 
 Overall, the final effect is simpler than what I had in mind at the start. My original pitch had fog that would part around ships, and areas with thicker fog as an obstacle. I didn't make much progress in the first weeks, and the longer I left it, the harder it became to start. I even considered switching to water simulation at one point. Still, I'm glad that I stuck with it. My takeaway for a next research project is to spend more time on a proper plan at the start, instead of simply diving in, so that I have a clear idea of what the next step is.
 
-### More Features and Learnings
+### More Features and Challenges Summarized
 
 - **Mini-map:** I noticed early on that our design didn't include a mini-map, and convinced the designers that it was important for navigation. Later on, I took over the task when a teammate got blocked on it. It scrolls over a texture of the level based on the player's position, and shows the enemies as icons.
 - **Stations:** I created a system that generalized the station class and allowed players to interact with stations on the ship.
