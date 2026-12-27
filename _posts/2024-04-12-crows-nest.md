@@ -2,7 +2,7 @@
 title: "Crow's Nest"
 categories: [Group Projects]
 image:
-  path: assets/post_data/crows-nest/crows_gameplay.gif
+  path: assets/post_data/crows-nest/crows-gameplay.gif
 description: A two player co-op ship game made in Unreal Engine with a multidisciplinary team during my first year at BUaS.
 skills: [Group, Unreal Engine, Blueprints, C++]
 show_on_home_page: true
