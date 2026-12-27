@@ -20,7 +20,7 @@ Another experience that will stick with me was the importance of keeping our tas
 
 ## Technical Decisions
 
-Below, I will go over: the what, the why, and my learnings.
+Below, I will go over: the what, the why, and my learnings. I'll start with an in-depth look at one feature, and end with a high-level view of the rest of the things I worked on.
 
 ### Formation Behavior
 

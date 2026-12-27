@@ -20,7 +20,7 @@ Another experience that will stick with me is that I learned the most from the t
 
 ## Technical Decisions
 
-Below, I will go over: the what, the why, and my learnings.
+Below, I will go over: the what, the why, and my learnings. I'll start with an in-depth look at one feature, and end with a high-level view of the rest of the things I worked on.
 
 ### Multi-Level Grid Traversal
 
@@ -36,7 +36,7 @@ My first version was faster, so I was on the right track, but it had an odd visu
 
 ![artifacts](../assets/post_data/voxel-tracer/artifacts-dda.png)
 
-After some detective work, I came to realize that the issue was in the structure of my loop. I was going back to the higher level search no matter what, even if the loop was at the edge of the voxel grid. This would cause an out-of-bounds read, resulting in the undefined behaviour seen in the image above. To fix this, my first step was to re-organize my code. Different logic shared the same function and was hard to reason with originally. After cleaning each task up into their own functions, it was far simpler to order it in my head and in code. Below, you can see some a snippet from the header and the function itself.
+The cause was what happened after the voxel search failed. That search only stops without a hit once the ray has left the world, but my code would then go back to the brick grid and clamp the ray's position to the nearest edge. From there it could hit voxels that it never actually passed through. To fix this, I took the voxel search out of the brick loop and split everything up into its own functions. Now, if the voxel search finds nothing, the ray is simply a miss.
 
 ```cpp
 void Scene::FindNearest( Ray& ray ) const
