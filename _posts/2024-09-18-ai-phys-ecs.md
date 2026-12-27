@@ -12,7 +12,7 @@ show_on_home_page: true
 
 Over the course of 8 weeks, I built a custom navigation system and 2D physics system in C++, along with a small demo game that uses both. We started from an existing engine called BEE, which already came with an entity component system (ECS). The final demo is shown in the gif above! This block, I was able to take my pathfinding from a simple graph to a full navmesh, write my own collision detection and resolution, and learn how to work with an ECS. I also really enjoyed thinking about how to design code that is simple for others to use!
 
-## General Takeaways From the Block
+## General Takeaways From the Project
 
 This block was the first time I *really* thought about the person that might have to use my code. My earlier projects were small, and it had never really crossed my mind that someone else might have to work with what I wrote. This time I had to separate the engine from the game, so for everything I made I had to ask myself: does the user need to know about this? It made me change quite a few things to be simpler and easier to read. Most of it did come at the end though, when I went back over my code. In future projects, I want to set aside time for this every week, so that I can use what I learn while I'm still writing the code.
 

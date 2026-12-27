@@ -12,7 +12,7 @@ show_on_home_page: true
 
 Over the course of the 8 weeks, my group was tasked with creating a custom RTS engine that supported builds for PC and Switch. We had a basic starting point given to us from the lecturers but, most prominently, had to implement the cross platform support and gameplay from scratch. This was a challenging but satisfying block for me, I was able to learn to work in a team of programmers using Agile planning, how to use the switch dev-kit with my work on our input system, creating gameplay for the demo showcases, and I also enjoyed exploring formation algorithms for the units!
 
-## General Takeaways From the Block
+## General Takeaways From the Project
 
 This was my first experience working in a team with just Programmers. We used Agile as our planning system and I enjoyed the process. With planning in mind, my biggest learning there was to not be afraid to have an imperfect plan. It's something that always gets better over time through the mistakes that you reflect on in retrospectives, or whatever moment you take to review. It's most important to be decisive and clear so that you can move forward, make your mistakes, identify them, and improve.
 

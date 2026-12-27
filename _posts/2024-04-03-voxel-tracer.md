@@ -12,7 +12,7 @@ show_on_home_page: true
 
 Over the course of 8 weeks, I built a voxel ray tracer in C++ on the CPU only and then used it to make a small game. We started from a template provided by our beloved lecturer, Dr. Jacco Bikker, which already included the basic voxel grid traversal. From there, I added the lights, shadows, materials, camera effects and gameplay on top. The final result is a short stealth game where you guide a sphere past sweeping spotlights to reach a castle, running at above 30 fps at a resolution of 512x256. This block really sticks out in my memory (even though I didn't end up getting super into graphics), I was able to learn how light and cameras work in a ray tracer, how to speed up the traversal of a voxel world, and how easily gameplay can come together once you have rays to work with! Seeing how the math translated to a beautiful render was always a big dopamine hit.
 
-## General Takeaways From the Block
+## General Takeaways From the Project
 
 My biggest learning from this block was to set realistic expectations. The first weeks went really well and I was on track or slightly ahead, so my expectations for the project skyrocketed. Then I ran straight into the harder challenges at full speed. I wanted to add reprojection, and I spent most of a week on blue noise that didn't make it into the final game. Realizing that my project wouldn't match what I had in my head was quite demotivating. In the end I set both aside so that I could finish a complete game, and I think that was the right call. Going forward, I want to temper my expectations the most on the projects that I'm the most excited about, as that is what I think would keep me motivated until the end.
 

@@ -14,7 +14,7 @@ Over the course of 8 weeks, I worked in a team of 13 programmers, designers, and
 
 [**Click here to check out the game on itch.io.**](https://buas.itch.io/team-chili)
 
-## General Takeaways From the Block
+## General Takeaways From the Project
 
 As it was everyone's first multidisciplinary project, there were a lot of early growing pains as we all learned how to work together. Our initial pitch went very poorly and it took a big hit on everyone's morale. I had some doubts about our direction and the presentation beforehand, but I didn't push hard enough to explain why. My biggest learning there was to be more assertive when I think that something is off, as there's the chance it could have made the difference. My teammates told me the same in our first peer review: they valued what I had to say, and wanted to hear it more often. I worked on this for the rest of the block, and by the second review they agreed that I had improved. The communication of the whole team grew a lot as well, and by the end we were functioning really well together.
 
