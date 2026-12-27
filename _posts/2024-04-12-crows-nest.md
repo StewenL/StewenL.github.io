@@ -12,6 +12,8 @@ show_on_home_page: true
 
 Over the course of 8 weeks, I worked in a team of 13 programmers, designers, and artists to make Crow's Nest, a local co-op game in Unreal Engine. Two players run around on the deck of the same ship, where they steer, fire the cannons, repair holes and fight off enemies while looking for treasure. The concept was based on an existing game, Lovers in a Dangerous Spacetime. Alongside the team work, each programmer also had their own research topic to bring into the game, and mine was fog as a post-process. I was able to learn how to work with other disciplines, how to use Unreal Engine for gameplay, UI and materials, and it was great to see people enjoy our game at the play-day on campus!
 
+[**Click here to check out the game on itch.io.**](https://buas.itch.io/team-chili)
+
 ## General Takeaways From the Block
 
 As it was everyone's first multidisciplinary project, there were a lot of early growing pains as we all learned how to work together. Our initial pitch went very poorly and it took a big hit on everyone's morale. I had some doubts about our direction and the presentation beforehand, but I didn't push hard enough to explain why. My biggest learning there was to be more assertive when I think that something is off, as there's the chance it could have made the difference. My teammates told me the same in our first peer review: they valued what I had to say, and wanted to hear it more often. I worked on this for the rest of the block, and by the second review they agreed that I had improved. The communication of the whole team grew a lot as well, and by the end we were functioning really well together.
@@ -58,5 +60,3 @@ Overall, the final effect is simpler than what I had in mind at the start. My or
 - **Tools for designers:** For our treasure chest event, I made a spawn system where designers can add an enemy to a list, pick its type and drag its position around in the editor.
 - **Camera:** I added a look-ahead that moves the camera in the direction that the ship is sailing. It scales with the speed of the ship, so the camera is centered again when you stop. I also made a trigger that moves the camera to a point of interest when the players enter an area.
 - **Particle effects:** We had a gap in this area and I wanted to learn something new, so I made effects such as the wake behind the ship using Unreal's Niagara system. The team liked it, and similar effects ended up being used in multiple places in the game.
-
-### [Click here to check out the game on itch.io.](https://buas.itch.io/team-chili)

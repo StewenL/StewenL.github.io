@@ -100,7 +100,7 @@ Overall, I calculated the time complexity to be `Nlog(N)`. This was mainly affec
 
 Though, as of writing this, I was curious if this really was the better choice and took a deeper look into it. I can now see that while the time complexity would remain the same, the vector is far better suited for the task. It stores the elements back to back in memory and I do not benefit from multimap's strengths in an ever-changing sorted collection. I think at the time, I just liked that the multimap just did the sorting for you.
 
-### Other Learnings
+### More Features and Challenges Summarized
 
 - **Keeping the formation class focused:** The formation only decides where units should stand, while the movement itself was handled by a teammate's system. Keeping that split clear made the API simple: you manage which units are in the formation, and ask it where they need to go. I also added a static `CreateFormation()` function that sets up the entity with all of its components, so that a formation could easily be created from anywhere in the engine or demo.
 - **Combat with components:** When a unit attacks, the attack gets queued in an `Attacking` component on that unit. The component stores the attacks, but also acts as a flag for the combat system, which resolves them and then removes it. This fit really well with the ECS, as the system only has to look at the entities that are actually attacking.
