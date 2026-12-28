@@ -6,6 +6,8 @@ image:
 description: A two player co-op ship game made in Unreal Engine with a multidisciplinary team during my first year at BUaS.
 skills: [Group, Unreal Engine, Blueprints, C++]
 show_on_home_page: true
+start_date: 2024-04-17
+end_date: 2024-06-12
 ---
 
 ## Overview

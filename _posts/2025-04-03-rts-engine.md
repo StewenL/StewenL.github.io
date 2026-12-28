@@ -6,6 +6,8 @@ image:
 description: A custom engine developed in a team of 7 programmers during my second year at BUaS.
 skills: [Group, Custom Engine, C++]
 show_on_home_page: true
+start_date: 2025-02-06
+end_date: 2025-04-03
 ---
 
 ## Overview

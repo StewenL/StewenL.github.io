@@ -1,0 +1,6 @@
+{% if page.start_date or page.end_date %} {% assign start_text = page.start_date | date: '%b %Y' %} 
+{% assign end_text = page.end_date | date: '%b %Y' | default: 'Present' %} 
+{% if page.start_date == nil or start_text == end_text %} {% assign project_dates = end_text %} 
+{% else %} {% assign project_dates = start_text | append: ' – ' | append: end_text %} 
+{% endif %} 
+{% endif %}

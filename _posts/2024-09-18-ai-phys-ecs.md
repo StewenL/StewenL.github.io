@@ -6,6 +6,8 @@ image:
 description: Navigation and physics systems built on top of an existing C++ ECS engine, developed during my second year at BUaS.
 skills: [Solo, C++, AI, Physics, ECS]
 show_on_home_page: true
+start_date: 2024-07-24
+end_date: 2024-09-18
 ---
 
 ## Overview

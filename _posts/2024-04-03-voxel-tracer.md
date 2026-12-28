@@ -6,6 +6,8 @@ image:
 description: A voxel ray tracer, and a small stealth game made with it, developed during my first year at BUaS.
 skills: [Solo, C++, Rendering]
 show_on_home_page: true
+start_date: 2024-02-07
+end_date: 2024-04-03
 ---
 
 ## Overview
