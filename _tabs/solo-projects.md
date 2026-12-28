@@ -6,7 +6,7 @@ order: 1
 ---
 
 <style>
-  @media (min-width: 1200px) {
+  @media (min-width: 1000px) {
     #panel-wrapper {
       display: none;
     }
